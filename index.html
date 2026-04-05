@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio with Contact Form</title>
+    <link rel="stylesheet" href="stylemedia.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header: Contains site title and navigation menu -->
+    <header>
+        <h2>Abeena A</h2>
+        <!-- Hamburger toggle -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        
+        <nav>
+            <ul>
+            <li><a href="#aboutme">About</a></li>
+            <li><a href="#mySkills">My Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#address">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main-->
+    <main>
+        <div class="main-div">
+            <div class="main-div-text">
+                <h1>Welcome, I'm <span style="color: blue;;">Abeena A</span>.</h1>
+                <p style="font-weight: bold;">QA Engineer | Designer | Learner </p>
+                <p class="main-div-textdesc">Iam an experienced QA Engineer with a strong background in Manual
+                    Testing.
+                    Over the years, I have worked on diverse projects,<br> ensuring software quality through meticulous test
+                    planning,
+                    execution, and defect management.
+                </p>
+            </div>
+            <div>
+                <img src="abi.jpeg" alt="Profile picture of Abeena A">
+            </div>
+        </div>
+    </main>
+
+    <!--Section-1 -->
+    <section id="aboutme">
+        <div>
+            <h3> About Me</h3>
+            <ul>
+                <li>Skilled in designing and executing test cases to identify bugs and improve product reliability.</li>
+                <li>Experienced in collaborating with cross‑functional teams to deliver high‑quality software on time.
+                </li>
+                <li>Passionate about continuous learning, adapting to new tools, and mentoring junior testers.</li>
+                <li>Continuous learner, developing web pages while ensuring user‑friendly applications.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!--Section-2 -->
+    <section id="mySkills">
+        <div>
+            <h3>My Skills</h3>
+            <div class="skill-sets">
+                <div class="skill1">
+                    <h4>Manual Testing </h4>
+                    <ul>
+                        <li>Testcase Preparation & Execution</li>
+                        <li>Smoke Testing</li>
+                        <li>Sanity Testing</li>
+                        <li>Regression & Retesting</li>
+                    </ul>
+
+                </div>
+
+                <div class="skill2">
+                    <h4>HTML & CSS </h4>
+                    <ul>
+                        <li>Building semantic and accessible web pages</li>
+                        <li>Styling layouts with Flexbox and Grid</li>
+                        <li>Responsive design for mobile and desktop</li>
+                        <li>Customizing forms and interactive elements</li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!--Section-3 -->
+    <section id="projects">
+        <article>
+            <div class="project-details">
+                <h3>Projects</h3>
+                <dl>
+                    <dt>
+                        <h4>Project1 : CONNEXUS - Web Application</h4>
+                    </dt>
+                    <dd>Connexus transforms manual workflows into one integrated system, centralizing vendor databases,
+                        contract management, benchmarking, scope of work creation, and RFP management on an all-in-one
+                        platform. 
+                        <br> Click here : <a href="https://www.joinconnexus.com/">Connexus</a>
+                    </dd>
+                </dl>
+                <dl>
+                    <dt>
+                        <h4>Project2 : FROM THE FARM - Web Application</h4>
+                    </dt>
+                    <dd>From The Farm connects customers directly to local farmers and ranchers to get the Fresh Food items.
+                        <br>Click here: <a href="https://fromthefarm.org/"> From The Farm</a> 
+                    </dd>
+                </dl>
+            </div>
+        </article>
+
+    </section>
+
+    <!--Section-4 -->
+    <section id="contacts">
+            <h3>Contact Me</h3>
+            
+            <form class="contact-form">
+                <!-- Name -->
+                <label for="name">
+                    <span class="required">*</span> Name 
+                    <span class="hint">(Only alphabets and spaces)</span>
+                </label>
+                <input type="text" id="name" name="Name" placeholder="Enter your name"
+                        required pattern="[A-Za-z\s]+" minlength="3" maxlength="50">
+
+                <!-- Email -->
+                <label for="email">
+                    <span class="required">*</span> Email Id 
+                    <span class="hint">(Min 3 chars)</span>
+                </label>
+                <input type="email" id="email" name="Email" placeholder="e.g. john@gmail.com"
+                        required minlength="3">
+
+                <!-- Subject -->
+                <label for="subj">
+                    <span class="required">*</span> Subject
+                </label>
+                <input type="text" id="subj" name="subject" placeholder="Subject"
+                        required minlength="3" maxlength="60">
+
+                <!-- Message -->
+                <label for="msg">Message</label>
+                <textarea id="msg" name="message" placeholder="Message"></textarea>
+
+                <!-- Submit -->
+                <input type="submit" value="Send Message" class="submit-btn">
+            </form>
+    </section>
+
+    <!--Footer -->
+    <footer id="address">
+        <div class="footer-div">
+            <p> &copy; 2026 <span style="color:blue;">Abeena A.</span> - All Rights Reserved</p>
+            <p>Email: <a href="mailto:abiahammed@gmail.com">abiahammed@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/abeenaahammed/">Abeena A</a></p>
+        </div>
+    </footer>
+
+
+
+
+</body>
+
+</html>
